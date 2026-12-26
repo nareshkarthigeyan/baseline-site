@@ -23,13 +23,13 @@ th,td{padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-alig
 <body>
 <main>
 <h1>Privacy policy for Baseline</h1>
-<p>Baseline (life.baseline.app) is a health and training log for Android, made by Naresh Karthigeyan. This policy says what the app does with your data.</p>
+<p>Baseline (life.baseline.app) is a health and training log for Android, made by Naresh Karthigeyan. This policy says what the app does with your data. It describes the version on Google Play; what is different in the version from GitHub has its own part below.</p>
 <p>Last changed: 26 December 2026</p>
 <h2>In short</h2>
 <ul>
-<li>What you log stays on your phone. The developer runs no server for Baseline and receives none of it.</li>
-<li>You don't need an account. There are no adverts, and your data is never sold.</li>
-<li>Some features go online. Each one is listed below, with what it sends and to whom.</li>
+<li>What you log stays on your phone. There is no server and no account, and the developer receives none of it.</li>
+<li>There are no adverts, and your data is never sold.</li>
+<li>The app goes online for two things only, both optional: looking up a barcode and showing a real map.</li>
 <li>You can export or delete your data at any time.</li>
 </ul>
 <h2>What the app keeps on your phone</h2>
@@ -37,6 +37,7 @@ th,td{padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-alig
 <li><strong>What you enter:</strong> workouts and plans, meals and water, weight, body measurements, goals, check-ins, notes, and your name if you give one.</li>
 <li><strong>Photos and recordings:</strong> progress photos, photos and videos of exercises, and voice cues you record.</li>
 <li><strong>Routes</strong> you add from GPX files.</li>
+<li><strong>Your cycle</strong>, if you switch it on. See "Cycle".</li>
 <li><strong>Readings from Health Connect</strong>, if you allow them.</li>
 </ul>
 <h2>Health Connect</h2>
@@ -53,58 +54,62 @@ th,td{padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-alig
 </tbody>
 </table>
 <p>If you switch it on, Baseline writes your finished workouts, their estimated energy and your weigh-ins to Health Connect, so that your other apps can show them.</p>
-<p>Baseline uses this data only to show it to you and for the features you see in the app. It is not used for adverts, not sold, and not used to decide about credit or insurance. No person at Baseline can see it. It leaves your phone only if you let the Coach see it, send it to your own server, or save a backup that includes weigh-ins or workouts taken from Health Connect. Google also describes its rules for apps that use Health Connect in its <a href="https://support.google.com/googleplay/android-developer/answer/12261419">health policy</a>.</p>
+<p>Baseline uses this data only to show it to you and for the features you see in the app. It is not used for adverts, not sold, and not used to decide about credit or insurance. No person at Baseline can see it. Baseline never sends it anywhere. It leaves the app only in a file you save or a backup folder you choose. See "Backups and exported files". Google also describes its rules for apps that use Health Connect in its <a href="https://support.google.com/googleplay/android-developer/answer/12261419">health policy</a>.</p>
 <p>To stop, switch it off in Settings &gt; Health Connect, or remove the permission in Android's settings. When you switch off writing, Baseline can also remove what it wrote.</p>
-<h2>When something leaves your phone</h2>
+<h2>Cycle</h2>
+<p>At the bottom of Health there is a private area where you can log your period and symptoms. It is off until you switch it on.</p>
+<ul>
+<li>It is kept encrypted on your phone, in a file of its own. You can add a lock or a code.</li>
+<li>It is never sent anywhere. The app's exports and backups do not contain it, and Android's own backup leaves it out.</li>
+<li>It leaves the app only if you do it yourself: by saving a sealed copy with a password, or by saving or printing the summary for a doctor. Whoever has the summary can read it.</li>
+<li>You can delete it on its own page, without deleting the rest of your log.</li>
+</ul>
+<h2>When the app goes online</h2>
 <table>
 <thead><tr><th scope="col">Feature</th><th scope="col">What is sent</th><th scope="col">To whom</th></tr></thead>
 <tbody>
 <tr><td data-name="Feature">Barcode lookup, after you allow it</td><td data-name="What is sent">The barcode number</td><td data-name="To whom">Open Food Facts</td></tr>
-<tr><td data-name="Feature">Maps of your routes</td><td data-name="What is sent">The part of the map you look at</td><td data-name="To whom">OpenStreetMap</td></tr>
-<tr><td data-name="Feature">The Coach, if you set it up and agree</td><td data-name="What is sent">See below</td><td data-name="To whom">The AI service you pick</td></tr>
-<tr><td data-name="Feature">Videos and video searches you open</td><td data-name="What is sent">The video or the search words</td><td data-name="To whom">YouTube (Google)</td></tr>
-<tr><td data-name="Feature">Import from Hevy</td><td data-name="What is sent">Your Hevy key</td><td data-name="To whom">Hevy</td></tr>
-<tr><td data-name="Feature">Automatic backup to a folder online (WebDAV)</td><td data-name="What is sent">Your backup file</td><td data-name="To whom">The service you enter</td></tr>
-<tr><td data-name="Feature">Your own Baseline server</td><td data-name="What is sent">Your log, and health readings if you switch that on</td><td data-name="To whom">The server you enter</td></tr>
-<tr><td data-name="Feature">Watch apps</td><td data-name="What is sent">Your current workout and what the watch needs</td><td data-name="To whom">Your own watch, through its maker's app</td></tr>
+<tr><td data-name="Feature">The real map behind a route, if you choose it</td><td data-name="What is sent">Which area of the map you look at, which is close to where you were</td><td data-name="To whom">OpenStreetMap</td></tr>
 </tbody>
 </table>
-<p>Every service you connect to also sees your internet address, as with any website. These services have their own privacy policies.</p>
+<p>Both services also see your internet address, as with any website, and have their own privacy policies. Your route itself is not sent. Without these two features the app needs no connection.</p>
+<p>A link you tap, such as an exercise video on YouTube, opens outside the app. That website's own policy applies there.</p>
 <p>You can see each address the app has contacted since it started in Settings &gt; About &amp; updates &gt; Network log.</p>
-<h3>The Coach</h3>
-<p>The Coach is an optional AI assistant. It needs your own key from an AI provider: Anthropic, OpenAI, Google Gemini, MiniMax, OpenRouter, or a service you enter yourself. Before the first request, the app shows what will be sent and to whom, and asks you.</p>
-<p>It sends your plan, workouts, strength trends, body weight, body measurements, your answers about goals and injuries, your units and language, and what you type. Under "What the Coach sees" you can switch off strength trends and body measurements. Check-ins, sleep, heart rate, steps and blood pressure are sent only if you switch them on there.</p>
-<p>The request goes from your phone straight to the provider. The developer doesn't see it. Your key is kept in Android's protected storage.</p>
-<p>You can take your agreement back at any time under "AI data sharing" in the Coach menu.</p>
 <h3>Sharing a routine</h3>
-<p>When you share a routine as a link, whoever has the link can see that routine. It is stored in the link itself and not on a server.</p>
+<p>When you share a routine as a file, link or QR code, whoever has it can see that routine. A link holds the routine in itself. It is not stored on a server.</p>
+<h3>Your watch</h3>
+<p>If you connect a Wear OS or Garmin watch, your current workout and what the watch needs go to your own watch, through the watch maker's app on your phone.</p>
+<h3>Spoken cues</h3>
+<p>If you switch on spoken cues, the text-to-speech app on your phone reads them out. Baseline does not offer voices that need the internet.</p>
+<h2>Backups and exported files</h2>
+<p>You can save your data to a file, make one file to move to another phone, or let the app save a backup to a folder you choose. <strong>These files are not encrypted.</strong> They contain your log and your photos, and also the readings taken from Health Connect and your routes. Whoever has a file can read it.</p>
+<p>If the folder you choose belongs to a cloud app, such as Google Drive, that app uploads the files to its own service.</p>
 <h3>Android's own backup</h3>
-<p>If backup is on in Android's settings, your phone may save the app's data to your own Google account. Your photos and videos, the readings from Health Connect and the sign-in to your own server are left out of that backup. Weigh-ins and workouts taken from Health Connect are part of your log and may be in it.</p>
+<p>If backup is on in Android's settings, your phone may save the app's data to your own Google account. That covers your training, food and weight. Your photos and videos, the readings from Health Connect, your routes and your cycle are left out. Weigh-ins and workouts taken over from Health Connect are part of your log and may be in it.</p>
 <h2>Permissions</h2>
 <ul>
 <li><strong>Camera:</strong> to scan barcodes and take progress photos. Barcodes are read on your phone; the camera picture goes nowhere.</li>
 <li><strong>Microphone:</strong> to record your own voice cues.</li>
 <li><strong>Notifications and exact alarms:</strong> for the rest timer, your workout and reminders.</li>
-<li><strong>Fingerprint, face or screen lock:</strong> to confirm that you want to delete an account on your own server. The app never receives your fingerprint or face.</li>
 <li><strong>NFC:</strong> to read tags at the gym that open a routine.</li>
 <li><strong>Location:</strong> this version does not ask for it.</li>
 </ul>
 <h2>How your data is protected</h2>
-<p>The app's data is in its private storage, which other apps can't read, and Android encrypts it with your phone. The public services above are reached over an encrypted connection (HTTPS). If you connect a server of your own at home without HTTPS, that connection is not encrypted, and the app warns you.</p>
+<p>The app's data is in its private storage, which other apps can't read, and Android encrypts it with your phone. The two services above are reached over an encrypted connection (HTTPS), and the app refuses unencrypted ones.</p>
 <h2 id="delete">Keeping and deleting</h2>
 <p>Your data stays on your phone until you delete it. The developer has no copy.</p>
 <ul>
 <li><strong>Delete single entries</strong> where you see them.</li>
-<li><strong>Delete everything</strong> in Settings &gt; Data &amp; backup &gt; Reset everything, or by uninstalling the app.</li>
+<li><strong>Delete everything</strong>, your cycle included, in Settings &gt; Data &amp; backup &gt; Reset everything, or by uninstalling the app.</li>
 <li><strong>Backups</strong> you made stay where you saved them until you delete them there. You can delete Android's backup in your Google account.</li>
 <li><strong>Health Connect</strong> keeps its own data. You can delete it there.</li>
-<li><strong>Your own server:</strong> Settings &gt; Account &gt; Delete my account removes your data there.</li>
-<li><strong>Services you used</strong>, such as an AI provider, keep data under their own rules. Ask them to delete it.</li>
 </ul>
 <h2>Children</h2>
 <p>Baseline is meant for adults and is not made for children.</p>
 <h2>Not medical advice</h2>
 <p>Baseline is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Speak to a doctor or another healthcare professional about your health.</p>
+<h2>The version from GitHub</h2>
+<p>Baseline can also be installed from GitHub. That version has more optional features, and some of them can send data to services you set up yourself, such as a server of your own or an AI service with your own key. The app says what is sent before you switch one on. It can also hold more kinds of private entries. They are treated in the same way as described under "Cycle".</p>
 <h2>Changes</h2>
 <p>If the app starts to handle data in another way, this page changes first, with a new date at the top.</p>
 <h2>Contact</h2>
